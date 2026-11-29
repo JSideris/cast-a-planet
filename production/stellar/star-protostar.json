@@ -1,0 +1,26 @@
+{
+  "output": "star-protostar.jpg",
+  "source": "build/stellar/release-02/film/embedded/scene.json",
+  "sourceSHA256": "8e01b4c5b98864a24fe37394be4aed584c4590c3da77e782c725ed932adb31d9",
+  "authoredSettings": "worlds/stars/embedded.json",
+  "renderer": "playback.stars.edition.Scene",
+  "nativePixels": [
+    1600,
+    900
+  ],
+  "downloadPixels": [
+    1600,
+    900
+  ],
+  "displayBloom": true,
+  "camera": {
+    "latitude": 14.64,
+    "longitude": 53.888,
+    "field_m": 37483242482592.0,
+    "exposure": 0.94,
+    "offset": [
+      0.0,
+      0.0
+    ]
+  }
+}

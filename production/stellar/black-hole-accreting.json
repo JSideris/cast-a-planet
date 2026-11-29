@@ -1,0 +1,28 @@
+{
+  "output": "black-hole-accreting.jpg",
+  "source": "build/stellar/release-02/film/massive-hole/scene.json",
+  "sourceSHA256": "fd599ea53283dfa932f2c418f896512c55da7a36a55ff98cb9d605d148bcbc10",
+  "authoredSettings": "worlds/stars/massive-hole.json",
+  "renderer": "playback.stars.edition.Scene",
+  "nativePixels": [
+    1600,
+    900
+  ],
+  "downloadPixels": [
+    1600,
+    900
+  ],
+  "displayBloom": true,
+  "camera": {
+    "latitude": 17.889792,
+    "longitude": -32.829824,
+    "field_m": 662286356428497.4,
+    "seconds": 737663.8305196051,
+    "band": "visible",
+    "exposure": 1.45,
+    "offset": [
+      -0.3,
+      0.0
+    ]
+  }
+}

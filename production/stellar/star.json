@@ -1,0 +1,27 @@
+{
+  "output": "star.jpg",
+  "source": "build/stellar/release-02/film/giant/scene.json",
+  "sourceSHA256": "24a307b93d751379b237c481df36e6f479abaea3e1df02fe68a3147dbf7316b3",
+  "authoredSettings": "worlds/stars/giant.json",
+  "renderer": "playback.stars.edition.Scene",
+  "nativePixels": [
+    1600,
+    900
+  ],
+  "downloadPixels": [
+    1600,
+    900
+  ],
+  "displayBloom": true,
+  "camera": {
+    "latitude": 16.52256,
+    "longitude": 17.95488,
+    "field_m": 2025980008234.3987,
+    "seconds": 14384456.837027086,
+    "exposure": 7.016871872958773,
+    "offset": [
+      0.0,
+      0.0
+    ]
+  }
+}

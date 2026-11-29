@@ -1,0 +1,42 @@
+{
+  "solar_camera_lon_lat_light": {
+    "earth": [
+      -14,
+      20,
+      "day"
+    ],
+    "mars": [
+      -8,
+      49,
+      "day"
+    ],
+    "moon": [
+      -94,
+      18,
+      "day"
+    ],
+    "mercury": [
+      -73,
+      16,
+      "day"
+    ],
+    "jupiter": [
+      -65,
+      14,
+      "day"
+    ],
+    "neptune": [
+      16,
+      -13,
+      "day"
+    ]
+  },
+  "other_engine_source": {
+    "neris.jpg": "build/production-audit-b214d12/ring-orbit.png",
+    "film-giant.jpg": "build/ardea-orbit.jpg",
+    "neris-surface.jpg": "build/pristine-reference-baseline/neris-3840.png",
+    "neris-sunset.jpg": "build/neris-release/Neris-Film/examples/inlet-sunset.png",
+    "ardea-storm.jpg": "build/giants/limb-dusk/volume.png",
+    "moon-terrain.jpg": "build/moon-outbox/far.jpg"
+  }
+}

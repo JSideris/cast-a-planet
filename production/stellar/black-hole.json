@@ -1,0 +1,28 @@
+{
+  "output": "black-hole.jpg",
+  "source": "build/stellar/release-02/film/quiet-hole/scene.json",
+  "sourceSHA256": "1b0946a6bfb987fbc5069044b888b3cde0f387e361f5e7e1a7da9394febda1b7",
+  "authoredSettings": "worlds/stars/quiet-hole.json",
+  "renderer": "playback.stars.edition.Scene",
+  "nativePixels": [
+    1920,
+    1080
+  ],
+  "downloadPixels": [
+    1600,
+    900
+  ],
+  "displayBloom": false,
+  "camera": {
+    "latitude": 13.115136,
+    "longitude": 25.256576000000003,
+    "field_m": 1572653.2209506128,
+    "seconds": 0.0,
+    "band": "visible",
+    "exposure": 2.25,
+    "offset": [
+      -0.45,
+      0.35
+    ]
+  }
+}

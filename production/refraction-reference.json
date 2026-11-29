@@ -1,0 +1,86 @@
+[
+  {
+    "height_m": 0.0,
+    "apparent_deg": 0.0,
+    "true_deg": -0.614235979577586,
+    "bend_deg": 0.614235979577586
+  },
+  {
+    "height_m": 0.0,
+    "apparent_deg": 0.27,
+    "true_deg": -0.27654981232807074,
+    "bend_deg": 0.5465498123280708
+  },
+  {
+    "height_m": 0.0,
+    "apparent_deg": 1.0,
+    "true_deg": 0.5851605063950984,
+    "bend_deg": 0.4148394936049016
+  },
+  {
+    "height_m": 0.0,
+    "apparent_deg": 5.0,
+    "true_deg": 4.838166209433425,
+    "bend_deg": 0.16183379056657543
+  },
+  {
+    "height_m": 0.0,
+    "apparent_deg": 15.0,
+    "true_deg": 14.941736278621846,
+    "bend_deg": 0.05826372137815383
+  },
+  {
+    "height_m": 0.0,
+    "apparent_deg": 45.0,
+    "true_deg": 44.98416724891181,
+    "bend_deg": 0.015832751088190378
+  },
+  {
+    "height_m": 0.0,
+    "apparent_deg": 90.0,
+    "true_deg": 90.0,
+    "bend_deg": 0.0
+  },
+  {
+    "height_m": 10000.0,
+    "apparent_deg": 0.0,
+    "true_deg": -0.1676247972392133,
+    "bend_deg": 0.1676247972392133
+  },
+  {
+    "height_m": 10000.0,
+    "apparent_deg": 0.27,
+    "true_deg": 0.11922099677077824,
+    "bend_deg": 0.15077900322922178
+  },
+  {
+    "height_m": 10000.0,
+    "apparent_deg": 1.0,
+    "true_deg": 0.8832257143590709,
+    "bend_deg": 0.11677428564092907
+  },
+  {
+    "height_m": 10000.0,
+    "apparent_deg": 5.0,
+    "true_deg": 4.952962659802651,
+    "bend_deg": 0.047037340197348954
+  },
+  {
+    "height_m": 10000.0,
+    "apparent_deg": 15.0,
+    "true_deg": 14.982940117222398,
+    "bend_deg": 0.017059882777601842
+  },
+  {
+    "height_m": 10000.0,
+    "apparent_deg": 45.0,
+    "true_deg": 44.99535870256804,
+    "bend_deg": 0.004641297431959401
+  },
+  {
+    "height_m": 10000.0,
+    "apparent_deg": 90.0,
+    "true_deg": 90.0,
+    "bend_deg": 0.0
+  }
+]

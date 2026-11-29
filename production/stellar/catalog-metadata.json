@@ -1,0 +1,60 @@
+{
+  "status": "Engine-generated catalog preview; not astronomical photography and not a film-ready delivery promise.",
+  "items": [
+    {
+      "id": "star",
+      "name": "Aurevane",
+      "image": "star.jpg",
+      "category": "Cool supergiant",
+      "caption": "A cool supergiant with immense convective cells across its visible photosphere.",
+      "properties": ["3,573 K effective temperature", "728 solar radii", "15 solar masses at formation"],
+      "provenance": "Seed 138, 12.5228 Myr along a Geneva stellar evolution track; baked release-02 film/giant.",
+      "limitations": "The track determines bulk properties. Visible convection is procedurally modeled, not a hydrodynamic simulation or a measured surface of a named star."
+    },
+    {
+      "id": "star-protostar",
+      "name": "Vesper Cradle",
+      "image": "star-protostar.jpg",
+      "category": "Embedded protostar",
+      "caption": "A forming star still wrapped in a dusty envelope, with an accretion disk and paired outflow cavities.",
+      "properties": ["320,000 years into modeled assembly", "0.161 solar masses in the envelope", "16° cavity half-angle"],
+      "provenance": "Seed 219, assembly model headed for a 0.3-solar-mass BHAC15 track; baked release-02 film/embedded.",
+      "limitations": "Illustrative projected dust, disk and cavity emission, not a calibrated telescope band or full radiative-transfer model."
+    },
+    {
+      "id": "star-active",
+      "name": "Helion Veil",
+      "image": "star-active.jpg",
+      "category": "Magnetically active G2 V star",
+      "caption": "Extreme ultraviolet reveals magnetic loops above a Sun-like star. Displayed in false color at 171 Å.",
+      "properties": ["171 Å simulated passband (17.1 nm)", "5,768 K effective temperature", "0.98 solar radii"],
+      "provenance": "Seed 135, 4,008.42 Myr along a Geneva track; baked release-02 film/active-g.",
+      "limitations": "False-color engine visualization of a procedural corona, not a visible-light photo or measured EUV radiance."
+    },
+    {
+      "id": "black-hole",
+      "name": "Vesper Null",
+      "image": "black-hole.jpg",
+      "category": "Isolated stellar-mass black hole",
+      "caption": "A diskless black hole bends a background starfield around a dark capture shadow.",
+      "properties": ["30 solar masses", "No luminous accretion disk", "Nonspinning Schwarzschild model"],
+      "provenance": "Seed 176; baked release-02 film/quiet-hole; tabulated Schwarzschild rays and procedural background.",
+      "limitations": "The background is procedural and display exposure was raised for legibility. The dark silhouette is the capture shadow, not a resolved event-horizon surface."
+    },
+    {
+      "id": "black-hole-accreting",
+      "name": "Cinder Meridian",
+      "image": "black-hole-accreting.jpg",
+      "category": "Accreting supermassive black hole",
+      "caption": "A lensed accretion disk glows around a supermassive black hole; light from the far side bends into view.",
+      "properties": ["6.5 billion solar masses", "Luminous accretion disk", "Nonspinning Schwarzschild model"],
+      "provenance": "Seed 771; baked release-02 film/massive-hole; tabulated Schwarzschild rays and procedural thin-disk emission.",
+      "limitations": "An illustrative model, not an image of M87*. No spin, magnetohydrodynamics, full radiative transfer, or jet modeling. This asset is not isolated."
+    }
+  ],
+  "relatedEngineFootage": {
+    "blackHoles": "docs/media/black-holes.mp4; 1920×1080 at 24 fps, 26 s. 0–4.5 s is the isolated approach. 4.5–8 s overlays a diagnostic sky grid. 8–13 s is the accreting stellar-mass angle transition; 13–17 s is a low angle showing the far side of that disk; 17–22 s is the accreting supermassive model.",
+    "stars": "docs/media/stars.mp4; labeled overview.",
+    "photosphericApproach": "docs/stars/review/approach.mp4; a separate labeled stellar approach, not a black-hole scene."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "output": "star-active.jpg",
+  "source": "build/stellar/release-02/film/active-g/scene.json",
+  "sourceSHA256": "0e2112672e7d242e02a7d1b524c1fe214dd6097d4f01e00032169fdfa4cb3a47",
+  "authoredSettings": "worlds/stars/active-g.json",
+  "renderer": "playback.stars.edition.Scene",
+  "nativePixels": [
+    1600,
+    900
+  ],
+  "downloadPixels": [
+    1600,
+    900
+  ],
+  "displayBloom": true,
+  "camera": {
+    "latitude": 6.704,
+    "longitude": 70.184,
+    "field_m": 3029948000.0727415,
+    "band": "171A",
+    "seconds": 11000,
+    "exposure": 3.2,
+    "offset": [
+      0.0,
+      0.0
+    ]
+  }
+}
